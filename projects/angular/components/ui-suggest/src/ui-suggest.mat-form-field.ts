@@ -206,7 +206,7 @@ export abstract class UiSuggestMatFormFieldDirective implements
     describedBy?: string;
 
     /**
-     * Emits the selected item value an item is selected.
+     * Emits the selected item value when an item is selected.
      *
      */
     @Output()

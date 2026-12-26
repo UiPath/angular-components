@@ -73,7 +73,7 @@ export interface VirtualScrollItem {
 export class UiVirtualScrollRangeLoaderDirective implements OnInit, OnDestroy {
 
     /**
-     * Used to extend the ListRange interval emmited by rangeLoad Output
+     * Used to extend the ListRange interval emitted by rangeLoad Output
      * this will expand at both ends with the specified number,
      * taking into account the status of the loading items
      * available

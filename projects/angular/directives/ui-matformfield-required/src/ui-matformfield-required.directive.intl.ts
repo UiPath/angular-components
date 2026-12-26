@@ -8,7 +8,7 @@ import {
 @Injectable()
 export class UiMatFormFieldRequiredIntl implements OnDestroy {
     /**
-     * Notify if changes have occured that require that the labels be updated.
+     * Notify if changes have occurred that require that the labels be updated.
      *
      */
     // eslint-disable-next-line rxjs/finnish
