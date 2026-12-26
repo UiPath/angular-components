@@ -15,7 +15,7 @@ import { IDropdownOption } from './filters/ui-grid-dropdown-filter.directive';
 @Injectable()
 export class UiGridIntl implements OnDestroy {
     /**
-     * Notify if changes have occured that require that the labels be updated.
+     * Notify if changes have occurred that require that the labels be updated.
      *
      */
     // eslint-disable-next-line rxjs/finnish
@@ -48,7 +48,7 @@ export class UiGridIntl implements OnDestroy {
      */
     clearSelectionTooltip = 'Clear Selection';
     /**
-     * Multi-page selection information tootlip.
+     * Multi-page selection information tooltip.
      *
      */
     multiPageSelectionInfoTooltip = 'Multi-page selection is enabled.';
